@@ -795,6 +795,7 @@
                                         "type": "object"
                                     },
                                     "payments": {
+                                        "description": "Formas de pagamento. Lista vazia ([]) é válida quando o cashback cobre a compra inteira.",
                                         "type": "array",
                                         "items": {
                                             "properties": {
@@ -1447,6 +1448,7 @@
                                         "type": "object"
                                     },
                                     "payments": {
+                                        "description": "Formas de pagamento. Lista vazia ([]) é válida quando o cashback cobre a compra inteira.",
                                         "type": "array",
                                         "items": {
                                             "properties": {
